@@ -11,8 +11,11 @@ graph TD;
     Tutorial-How-To-Play-Gameplay-->Tutorial-How-To-Play-Winnings;
     Tutorial-How-To-Play-Winnings-->Tutorial-How-To-Play-Alarms;
     Tutorial-How-To-Play-Alarms-->Tutorial-How-To-Play-Police;
+    Tutorial-How-To-Play-Police-->Tutorial;
     Options-->Main-Menu;
     Game-Setup-->Play-Screen;
     Play-Screen-->Status-Screen;
+    Status-Screen-->Mod-Screen;
+    Mod-Screen-->Play-Screen;
     
 ```
