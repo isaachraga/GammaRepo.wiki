@@ -1,6 +1,6 @@
 Welcome to the GammaRepo wiki!
 
-This is our navigation diagram through our game:
+"Sticky Fingers" Navigation Diagram:
 ```mermaid
 graph TD;
     Pause-Screen;
