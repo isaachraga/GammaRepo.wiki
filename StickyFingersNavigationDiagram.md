@@ -1,5 +1,6 @@
 ```mermaid
 graph TD;
+    Pause-Screen;
     Start-Screen-->Main-Menu;
     Main-Menu-->Tutorial;
     Main-Menu-->Options;
