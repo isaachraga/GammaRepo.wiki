@@ -13,6 +13,6 @@ graph TD;
     Tutorial-How-To-Play-Alarms-->Tutorial-How-To-Play-Police;
     Options-->Main-Menu;
     Game-Setup-->Play-Screen;
-    Play-Screen-->Status Screen;
+    Play-Screen-->Status-Screen;
     
 ```
