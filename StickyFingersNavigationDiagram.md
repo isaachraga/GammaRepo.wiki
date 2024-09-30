@@ -7,6 +7,7 @@ graph TD;
     Main-Menu-->Start-Screen;
     Main-Menu-->Game-Setup;
     Main-Menu-->Credits;
+    Credits-->Main-Menu;
     Tutorial-->Tutorial-How-To-Play-Goal;
     Tutorial-How-To-Play-Goal-->Tutorial-How-To-Play-Gameplay;
     Tutorial-How-To-Play-Gameplay-->Tutorial-How-To-Play-Winnings;
