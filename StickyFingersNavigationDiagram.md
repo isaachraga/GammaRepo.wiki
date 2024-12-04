@@ -17,9 +17,9 @@ graph TD;
     Options-->Main-Menu;
     Game-Setup-->Play-Screen;
     Play-Screen-->Status-Screen;
-    Play-Screen-->Win-Screen;
-    Win-Screen-->Main-Menu;
     Status-Screen-->Mod-Screen;
     Mod-Screen-->Play-Screen;
+    Play-Screen-->Win-Screen;
+    Win-Screen-->Main-Menu;
     
 ```
